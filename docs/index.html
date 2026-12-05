@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Concert Repertoire API - Swagger UI</title>
+  <link rel="stylesheet" type="text/css" href="https://unpkg.com" />
+</head>
+<body>
+  <div id="swagger-ui"></div>
+  <script src="https://unpkg.com"></script>
+  <script>
+    window.onload = function() {
+      SwaggerUIBundle({
+        url: "./openapi.json",
+        dom_id: '#swagger-ui',
+        presets: [
+          SwaggerUIBundle.presets.apis,
+          SwaggerUIBundle.SwaggerUIStandalonePreset
+        ],
+        layout: "BaseLayout"
+      });
+    };
+  </script>
+</body>
+</html>
